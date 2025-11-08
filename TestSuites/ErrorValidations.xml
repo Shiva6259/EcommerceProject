@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Suite" parallel="tests">
+<groups>
+<run>
+<include name="ErrorHandling"/>
+</run>
+</groups>
+  <test thread-count="5" name="Error Vdalidations Test">
+    <classes>
+      <class name="TestComponents.ErrorValidations"/>
+    </classes>
+  </test>
+  <test name="StandAlone Test For PageObjects">
+  <classes>
+   <class name="TestComponents.StandaloneTestForPageObjects"/>
+  </classes>
+  </test>
+</suite>
